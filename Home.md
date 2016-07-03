@@ -34,7 +34,7 @@ In this case data-generation is done by implementing the models in [StochPy](htt
 
 in its working folder, usually: `~/Stochpy/pscmodels`.
 
-Data-generation is _parallel_, and exploits a custom number of processor is provided, as many training points are sampled; the time to generate the required data was, on a 49 cores machine , more than 10 hours.
+Data-generation is _parallel_, and a custom number of processors can be used; the time to generate the required data was, on a 49 cores machine, approx. 10 hours.
 
 To re-run data-generation execute the UNIX script `Stochpy/run.sh`. That will make use of the implementations in files `Model.py`, and `SingleSimulation.py`. The former file is the real parallel implementation of data-generation. The latter file provides the implementation of a single simulation of the system, and can be used to generate some of the figures shown in the manuscript.
 
